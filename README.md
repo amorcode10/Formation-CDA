@@ -1,19 +1,22 @@
-# Formation CDA – Développeur Concepteur d'Applications
+# Concepteur Développeur d’Applications · SJT Formation
 
-Bienvenue dans mon dossier de formation CDA.
+Je suis Amor Krybi, développeur full stack junior à Paris. Ce dépôt rassemble mes travaux pratiques en formation CDA, de l’intégration d’une maquette à la création d’un serveur HTTP.
 
-Ce dépôt regroupe l'ensemble des exercices, travaux pratiques et projets réalisés tout au long de ma formation.
+## Quatre projets à explorer
 
-Vous y trouverez les différents langages et technologies étudiés, notamment :
+| Projet | Objectif de l’exercice | Technologies |
+| --- | --- | --- |
+| [Page Lamborghini](html/tp-lamborghini) | Reproduire une page à partir de captures et adapter la mise en page aux écrans mobiles. | HTML5, CSS Grid, Flexbox, media queries |
+| [Analyse de transactions](javascript/node-bank-api-labs) | Filtrer et trier des opérations bancaires pour produire des rapports. | JavaScript, Node.js |
+| [Analyseur de texte en ligne de commande](javascript/exercice-cli-1-easy) | Lire un fichier et compter les lignes, les mots et les caractères avec l’option `--stats`. | Node.js, CLI |
+| [Serveur HTTP](javascript/exercice-node-2-hello-server) | Démarrer un serveur local et répondre à une requête HTTP. | Node.js, npm |
 
-- **HTML5** : structure des pages web.
-- **CSS3** : mise en forme et responsive design.
-- **JavaScript** : programmation et interactions.
-- **Node.js** : développement côté serveur.
-- **Git et GitHub** : gestion de versions et travail avec les dépôts.
-- **Bash** : utilisation de la ligne de commande.
-- **API** : communication et échanges de données.
+L’exercice sur les transactions s’appuie sur le [support pédagogique de ymtech-labs](https://github.com/ymtech-labs/node-bank-api-labs).
 
-Ce dossier me permet de conserver une trace de mon apprentissage, de suivre ma progression et de regrouper les compétences acquises pendant la formation.
+## Exercices et outils
 
-**Objectif :** progresser et développer mes compétences en développement web et logiciel.
+- **JavaScript** · [Fonctions](javascript/exercice-fonctions-1-easy) et [tableaux](javascript/exercice-tableaux-1-easy)
+- **Intégration web** · [HTML](html) et [CSS](css)
+- **Environnement de travail** · Git, GitHub et Bash
+
+[Mon profil GitHub](https://github.com/amorcode10) · [LinkedIn](https://www.linkedin.com/in/amor-krybi-90133a380/)
