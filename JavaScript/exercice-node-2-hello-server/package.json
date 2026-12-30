@@ -1,0 +1,7 @@
+{
+    "name": "exercice-node-2-hello-server",
+    "version": "1.0.0",
+    "scripts": {
+        "dev": "node --watch server.js"
+    }
+}

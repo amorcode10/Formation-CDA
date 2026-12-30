@@ -1,0 +1,144 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #f5f7fa;
+    font-family: Arial, sans-serif;
+    color: #344454;
+}
+
+.form-card {
+    max-width: 680px;
+    margin: auto;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 14px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 38px;
+    font-size: 30px;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group > label,
+legend {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+input:not([type="radio"]):not([type="checkbox"]),
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #c9a49a;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #3498db;
+}
+
+small {
+    display: block;
+    margin-top: 8px;
+    color: #999;
+    font-size: 13px;
+}
+
+fieldset {
+    border: none;
+    padding: 0;
+}
+
+.radio-group {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.radio-group label,
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-weight: normal;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: #3498db;
+}
+
+.checkbox-group {
+    margin-bottom: 18px;
+}
+
+a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 22px;
+}
+
+button {
+    padding: 13px 20px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.reset {
+    background: #e9ecef;
+    color: #46515b;
+}
+
+.submit {
+    flex: 1;
+    background: #3498db;
+    color: white;
+}
+
+.submit:hover {
+    background: #2787c7;
+}
+
+.reset:hover {
+    background: #dce1e5;
+}
+
+@media (max-width: 600px) {
+    .form-card {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}

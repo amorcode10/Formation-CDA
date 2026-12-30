@@ -1,0 +1,22 @@
+p {
+    color: #0056b3;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+.importante {
+    color: #b00020;
+    font-weight: bold;
+}
+#special {
+    color: #24b300;
+    font-style: italic;
+}
+.conteneur {
+    margin: 10px 0;
+    padding: 8px;
+    background-color: #f2f2f2;
+}
+#id {
+    color: #ff6600;
+    text-decoration: underline;
+}

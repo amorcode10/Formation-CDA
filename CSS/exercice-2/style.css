@@ -1,0 +1,167 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: #7a93bb;
+    background: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+}
+
+header {
+    height: 120px;
+    flex: 0 0 120px;
+    text-align: center;
+    border-bottom: 1px solid #cfd7e1;
+    padding-top: 34px;
+}
+
+header h1 {
+    margin: 0;
+    color: #2f4d82;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 28px;
+    line-height: 1.1;
+}
+
+header p {
+    margin: 17px 0 0;
+    color: #8fa0ba;
+    font-size: 13px;
+}
+
+main {
+    flex: 1;
+    padding: 9px 13px 0;
+}
+
+h2 {
+    margin: 0;
+    color: #315785;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 21px;
+    line-height: 1.2;
+}
+
+.importance h2 {
+    margin-bottom: 22px;
+}
+
+.importance .intro {
+    margin: 0 0 12px;
+    font-size: 13px;
+}
+
+.importance .details {
+    margin: 0;
+    color: #4f5052;
+    font-size: 11.5px;
+    line-height: 1.45;
+}
+
+blockquote {
+    margin: -10px 0 12px;
+    padding: 9px 20px 8px;
+    border-left: 2px solid #b8d2e8;
+    color: #8090aa;
+    background: #fafbfc;
+}
+
+blockquote p {
+    margin: 0 0 3px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 12px;
+    font-style: italic;
+}
+
+blockquote cite {
+    font-size: 11px;
+    font-style: italic;
+}
+
+.polices h2 {
+    margin-bottom: 21px;
+}
+
+.polices p {
+    margin: 0 0 12px;
+}
+
+.polices strong,
+.polices em {
+    color: #506a8d;
+}
+
+.polices ul {
+    margin: 0 0 21px;
+    padding-left: 26px;
+    color: #3f4247;
+}
+
+.polices li {
+    margin: 0 0 8px;
+}
+
+.proprietes h2 {
+    margin-bottom: 19px;
+}
+
+.property-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 22px;
+    color: #72777d;
+}
+
+.property-grid code {
+    display: block;
+    margin-bottom: 13px;
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+}
+
+.property-grid p {
+    margin: 0;
+    color: #56585b;
+    font-size: 12px;
+}
+
+.property-grid .transform {
+    text-transform: uppercase;
+}
+
+.property-grid .spacing {
+    letter-spacing: 1px;
+}
+
+.property-grid .line-height {
+    line-height: 2;
+}
+
+.property-grid .align {
+    text-align: center;
+}
+
+.property-grid .decoration {
+    text-decoration: underline;
+}
+
+footer {
+    height: 64px;
+    flex: 0 0 64px;
+    border-top: 1px solid #dfe4ea;
+    color: #96a4b8;
+    text-align: center;
+    padding-top: 23px;
+    font-size: 11px;
+}
