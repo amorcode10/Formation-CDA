@@ -1,0 +1,130 @@
+
+EXERCICE 1 - EXPLORER HTTP AVEC CURL
+
+PARTIE 1 - LIRE UNE RÉPONSE
+
+1. Redirection HTTP vers HTTPS (http://github.com)
+
+Commande sans suivi :
+curl -i http://github.com
+
+Code initial :
+301 (Moved Permanently)
+
+En-tête de redirection et URL cible :
+Location: https://github.com/
+
+Commande avec suivi :
+curl -sL -o /dev/null -w "%{http_code} %{num_redirects}\n" http://github.com
+
+Code final :
+200
+
+Nombre de redirections :
+1
+
+
+2. Comparer les types de contenu
+
+Commande pour /json :
+curl -I https://httpbin.org/json
+
+Content-Type :
+application/json
+
+Commande pour /html :
+curl -I https://httpbin.org/html
+
+Content-Type :
+text/html; charset=utf-8
+
+Différence :
+JSON renvoie des données structurées.
+HTML renvoie du contenu destiné à afficher une page Web.
+
+
+3. Observer une requête avec curl -v
+
+Commande :
+curl -v https://httpbin.org/get
+
+Adresse IP contactée :
+[À relever dans le terminal]
+
+Ligne de requête :
+[À relever dans le terminal]
+
+En-têtes envoyés :
+[À relever dans le terminal]
+
+Ligne de statut reçue :
+[À relever dans le terminal]
+
+
+PARTIE 2 - ENVOYER DES REQUÊTES
+
+1. Requête GET avec paramètres
+
+Commande :
+curl -s -G https://httpbin.org/get --data-urlencode "city=Lyon" --data-urlencode "q=café crème"
+
+URL obtenue :
+https://httpbin.org/get?city=Lyon&q=caf%C3%A9+cr%C3%A8me
+
+Paramètres reçus par le serveur :
+city = Lyon
+q = café crème
+
+
+2. Requête POST JSON
+
+Commande avec Content-Type: application/json :
+curl -s https://httpbin.org/post -H "Content-Type: application/json" -d '{"title": "Mon article", "published": false}'
+
+Champ json reçu :
+{"title":"Mon article","published":false}
+
+Commande sans Content-Type explicite :
+curl -s https://httpbin.org/post -d '{"title": "Mon article", "published": false}'
+
+Champ json reçu :
+null
+
+Où se trouve le contenu envoyé ?
+Dans le corps (body) de la requête HTTP.
+
+Explication :
+Sans Content-Type explicite, curl utilise application/x-www-form-urlencoded.
+Le serveur ne reconnaît donc pas le contenu comme du JSON.
+
+
+3. Authentification Bearer
+
+Commande sans jeton :
+curl -s -o /dev/null -w "%{http_code}\n" https://httpbin.org/bearer
+
+Code de statut :
+401
+
+Commande avec jeton :
+curl -s -o /dev/null -w "%{http_code}\n" -H "Authorization: Bearer mon-jeton" https://httpbin.org/bearer
+
+Code de statut :
+200
+
+Différence observée :
+Sans jeton, le serveur refuse l'accès.
+Avec le jeton fictif, le serveur accepte la requête.
+
+
+PARTIE 3 - SCRIPT DE VÉRIFICATION
+
+Fichier :
+check-url.sh
+
+Commande de test :
+./check-url.sh http://github.com https://httpbin.org/status/404 https://domaine-inexistant-123.invalid
+
+Résultat attendu :
+Une ligne par URL.
+Le code final est 1 car une URL renvoie une erreur HTTP et une autre est inaccessible.
