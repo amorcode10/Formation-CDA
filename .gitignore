@@ -3,3 +3,4 @@
 !.env.example
 node_modules/
 .DS_Store
+/javascript/current-training-git-2/origin.git/
